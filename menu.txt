@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Restaurant</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>menu MY RESTUARANT</h1>
+            <p>welcome to our restaurant!</p>
+        </header>
+        <nav>
+            <a href="index.html">Home|</a>
+            <a href="about.html">About|</a>
+            <a href="menu.html">Menu</a>
+        </nav>
+        <section>
+           <ul>
+            <li>rice</li>
+            <li>chicken</li>
+            <li>fish</li>
+            <li>fronce</li>
+            <li>kfc</li>
+           </ul>
+        </section>
+        <footer>
+            <p>&copy; 2026 MY RESTAURANT. ALL RIGHTS RESERVED.</p>
+        </footer>
+    </body>
+</html>
